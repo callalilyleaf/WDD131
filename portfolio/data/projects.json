@@ -1,46 +1,31 @@
 {
   "version": 1,
-  "snapshotId": "4d5ec3db-de80-4189-a148-98b0502743b6",
-  "publishedAt": "2026-12-12T19:13:48.944087+00:00",
+  "snapshotId": "8e60edfa-1bb5-47d1-818f-ab2c2a553864",
+  "publishedAt": "2026-12-12T19:25:52.058135+00:00",
   "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
   "projects": [
     {
       "id": "1490461186",
       "title": "portfolio-monitor",
       "url": "https://github.com/callalilyleaf/portfolio-monitor",
-      "description": "Improved summary validation and handling in the portfolio synchronization agent.",
+      "description": "Show sync progress while updates run with a spinner and step/status message",
       "tags": [
-        "Python",
-        "jsonschema",
-        "LangChain",
-        "Gemini"
+        "TypeScript",
+        "React",
+        "CSS",
+        "HTML"
       ],
-      "latest": "Added robust normalization and validation for Gemini-generated project summaries to ensure adherence to the portfolio contract.",
-      "date": "2026-12-12T19:11:11Z",
-      "revision": "6850fc0e6bb3a5bcc8c4813d1b04ae95595ddf18c30fdc12014390e0e487bcc2",
+      "latest": "Added an interactive run status component displaying progress steps and a spinner when portfolio updates are triggered.",
+      "date": "2026-12-12T19:17:28Z",
+      "revision": "94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4",
       "configuration": "294157573e3c6eff5fccbdcee0e3f940030354da815b4e4f363a7b473e7668ec",
       "evidence": [
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/6850fc0e6bb3a5bcc8c4813d1b04ae95595ddf18c30fdc12014390e0e487bcc2",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/fff049939e0ba6c9aa33d62ab48351fb019a16c1c45051df93746d3beaa5aeca",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/44d9c204d6a553fbdd7e67684dc885869b4784b414c794e0ab5fb8d0a0a715d9",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/18f6afbfd8a7fdfc36e2bf31990447724f6dd781e893b860019405c5407673f0",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/9950d34a068d6f7ef07739ad2403a4cf4ba393485f9b090157aad4bf8e8c5cc2",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/92aa649e0ad7e140c7212da3684026a0ab9fc247295047f1d334504b9b013188",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/5db47803712a973b786153894e1ef404282492118a5733a3a809eda32e86a55d",
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/2e702a49a5690a77bf20f74e822413c4abad4c195b3aef54d3c8eb8a4c0f678e",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/6850fc0e6bb3a5bcc8c4813d1b04ae95595ddf18c30fdc12014390e0e487bcc2/README.md",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/6850fc0e6bb3a5bcc8c4813d1b04ae95595ddf18c30fdc12014390e0e487bcc2/package.json",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/6850fc0e6bb3a5bcc8c4813d1b04ae95595ddf18c30fdc12014390e0e487bcc2/agent/requirements.txt"
+        "https://github.com/callalilyleaf/portfolio-monitor/commit/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/README.md",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/package.json",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/agent/requirements.txt"
       ],
-      "industry": [
-        {
-          "technology": "Python",
-          "company": "Dropbox",
-          "use": "Dropbox uses mypy to catch type errors across millions of lines of Python.",
-          "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
-          "verified": "2026-12-09"
-        }
-      ]
+      "industry": []
     },
     {
       "id": "1138726010",
