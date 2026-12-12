@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "snapshotId": "64810263-ac35-4120-8d74-21610f792ca6",
+  "publishedAt": "2026-12-12T19:05:49.623246+00:00",
+  "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
+  "projects": [
+    {
+      "id": "1138726010",
+      "title": "WDD131",
+      "url": "https://github.com/callalilyleaf/WDD131",
+      "description": "Dynamic web fundamentals portfolio project with search features, project timeline, and integration of monitored projects.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "latest": "Integrated monitored projects into portfolio search and timeline, updated mobile-first CSS styling, and improved text contrast for accessibility.",
+      "date": "2026-12-12T04:04:57Z",
+      "revision": "41d97c176169480aca8e0d768e6bebfd9de621eb",
+      "configuration": "e2095f3bf22054c837b11a3b53d9111a088517a328f962236215361d4176cc41",
+      "evidence": [
+        "https://github.com/callalilyleaf/WDD131/commit/41d97c176169480aca8e0d768e6bebfd9de621eb",
+        "https://github.com/callalilyleaf/WDD131/commit/b68eef76d5d9b9c51b9217272581d36c14ad297b",
+        "https://github.com/callalilyleaf/WDD131/commit/be9cb4f6bd47b827d5b4e76fd6e892354850f013",
+        "https://github.com/callalilyleaf/WDD131/commit/bccd98739b64c5248d5b4bc8c4b24cf38b660d5c",
+        "https://github.com/callalilyleaf/WDD131/blob/41d97c176169480aca8e0d768e6bebfd9de621eb/README.md"
+      ],
+      "industry": []
+    },
+    {
+      "id": "1419930762",
+      "title": "mealprep_assistant",
+      "url": "https://github.com/callalilyleaf/mealprep_assistant",
+      "description": "A meal prep assistant application that helps users decide what to cook and what groceries to buy using LangChain and Google GenAI.",
+      "tags": [
+        "Python",
+        "LangChain",
+        "LangChain Google GenAI",
+        "uv"
+      ],
+      "latest": "No changes in the reporting period.",
+      "date": "2026-10-14T23:37:50Z",
+      "revision": "bebfbb522bd9b4322a90474984e5c7a70ac4537b",
+      "configuration": "e2095f3bf22054c837b11a3b53d9111a088517a328f962236215361d4176cc41",
+      "evidence": [
+        "https://github.com/callalilyleaf/mealprep_assistant/blob/bebfbb522bd9b4322a90474984e5c7a70ac4537b/README.md",
+        "https://github.com/callalilyleaf/mealprep_assistant/blob/bebfbb522bd9b4322a90474984e5c7a70ac4537b/pyproject.toml"
+      ],
+      "industry": [
+        {
+          "technology": "Python",
+          "company": "Dropbox",
+          "use": "Dropbox uses mypy to catch type errors across millions of lines of Python.",
+          "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
+          "verified": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "1398713156",
+      "title": "DS-295R-agentic-programming-class-notes",
+      "url": "https://github.com/callalilyleaf/DS-295R-agentic-programming-class-notes",
+      "description": "Provides Google Colab notes and materials for the DS 295R course.",
+      "tags": [
+        "Google Colab",
+        "Jupyter Notebook"
+      ],
+      "latest": "No changes in the reporting period.",
+      "date": "2026-09-30T20:39:33Z",
+      "revision": "f5ceb50f20d55ab91a0dec96aa52295562f2db6a",
+      "configuration": "e2095f3bf22054c837b11a3b53d9111a088517a328f962236215361d4176cc41",
+      "evidence": [
+        "https://github.com/callalilyleaf/DS-295R-agentic-programming-class-notes/blob/f5ceb50f20d55ab91a0dec96aa52295562f2db6a/README.md"
+      ],
+      "industry": []
+    }
+  ]
+}
