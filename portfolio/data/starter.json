@@ -1,0 +1,78 @@
+[
+  {
+    "title": "LLM Research Agent",
+    "description": "An autonomous AI agent that searches academic papers, summarizes findings, and generates structured reports using LangChain and OpenAI APIs.",
+    "tags": [
+      "Python",
+      "AIAgent",
+      "MachineLearning"
+    ],
+    "date": "2025 Feb"
+  },
+  {
+    "title": "React Flow Diagram Editor",
+    "description": "An interactive node-based diagram editor built with React Flow, supporting drag-and-drop nodes, custom edges, and JSON export.",
+    "tags": [
+      "ReactFlow",
+      "JavaScript"
+    ],
+    "date": "2024 Nov"
+  },
+  {
+    "title": "Personal Finance Tracker",
+    "description": "A full-stack web app to track income, expenses, and portfolios, with visual dashboards built using Plotly and a FastAPI backend.",
+    "tags": [
+      "Python",
+      "DataScience",
+      "Backend"
+    ],
+    "date": "2024 Sep"
+  },
+  {
+    "title": "Stock Price Predictor",
+    "description": "An LSTM-based model trained on 10 years of S&P 500 data to forecast 7-day price movements using technical indicator features.",
+    "tags": [
+      "Python",
+      "MachineLearning",
+      "DataScience"
+    ],
+    "date": "2024 Jul"
+  },
+  {
+    "title": "Java REST API Server",
+    "description": "A Spring Boot REST API with JWT authentication, PostgreSQL integration, and Docker support. Handles 500+ requests/sec under load.",
+    "tags": [
+      "Java",
+      "Backend"
+    ],
+    "date": "2024 May"
+  },
+  {
+    "title": "C# Puzzle Platformer",
+    "description": "A 2D puzzle-platformer built in Unity with procedurally generated levels, save-state management, and a custom physics component.",
+    "tags": [
+      "C#"
+    ],
+    "date": "2024 Mar"
+  },
+  {
+    "title": "ETL Data Pipeline",
+    "description": "An Apache Airflow pipeline ingesting, cleaning, and transforming 1M+ daily records from multiple APIs into a PostgreSQL data warehouse.",
+    "tags": [
+      "Python",
+      "DataScience",
+      "Backend"
+    ],
+    "date": "2023 Dec"
+  },
+  {
+    "title": "Neural Net From Scratch",
+    "description": "A fully-connected neural network implemented in NumPy with backpropagation, dropout, and batch normalization — no ML frameworks used.",
+    "tags": [
+      "Python",
+      "MachineLearning",
+      "AIAgent"
+    ],
+    "date": "2023 Oct"
+  }
+]
