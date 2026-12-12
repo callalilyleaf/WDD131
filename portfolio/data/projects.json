@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "snapshotId": "4084d46c-c7d3-430b-9582-cb310356d047",
-  "publishedAt": "2026-12-12T21:22:52.891766+00:00",
+  "snapshotId": "8ae09497-6106-4fbb-b333-932fb0359953",
+  "publishedAt": "2026-12-12T21:35:35.497726+00:00",
   "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
   "projects": [
     {
@@ -166,6 +166,50 @@
       "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
       "evidence": [
         "https://github.com/callalilyleaf/DS-295R-agentic-programming-class-notes/blob/f5ceb50f20d55ab91a0dec96aa52295562f2db6a/README.md"
+      ],
+      "industry": [
+        {
+          "technology": "Python",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox uses mypy for type checking across millions of lines of Python, improving code understanding and maintenance at scale.",
+          "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
+          "verified": "2026-12-12"
+        },
+        {
+          "technology": "Python",
+          "company": "Meta",
+          "companyId": "meta",
+          "iconText": "\u221e",
+          "iconColor": "0866FF",
+          "use": "Meta uses Python across backend services, Instagram, data science, and machine learning work.",
+          "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python/",
+          "verified": "2026-12-12",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "id": "1396570452",
+      "title": "local-agent",
+      "url": "https://github.com/callalilyleaf/local-agent",
+      "description": "Local AI agent project utilizing LangChain and Google GenAI for specialized tasks including German pronunciation assistance.",
+      "tags": [
+        "Python",
+        "LangChain",
+        "langchain-google-genai",
+        "python-dotenv",
+        "uv"
+      ],
+      "latest": "No changes in the reporting period.",
+      "date": "2026-09-29T21:33:31Z",
+      "revision": "1dc47a30e45450a465e8c0b75ebbda29bcbf17a4",
+      "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
+      "evidence": [
+        "https://github.com/callalilyleaf/local-agent/blob/1dc47a30e45450a465e8c0b75ebbda29bcbf17a4/README.md",
+        "https://github.com/callalilyleaf/local-agent/blob/1dc47a30e45450a465e8c0b75ebbda29bcbf17a4/pyproject.toml"
       ],
       "industry": [
         {
