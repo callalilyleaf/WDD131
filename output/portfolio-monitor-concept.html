@@ -1,0 +1,100 @@
+<div id="portfolio-monitor-concept" aria-label="Portfolio monitor concept">
+  <style>
+    #portfolio-monitor-concept { color-scheme:light dark; --pm-bg:light-dark(#f5f6f8,#15191f); --pm-panel:light-dark(#ffffff,#20252d); --pm-ink:light-dark(#192b36,#ecf2f5); --pm-muted:light-dark(#52636f,#b7c3cc); --pm-line:light-dark(#dbe2e7,#3c4752); --pm-accent:light-dark(#15645c,#83d9c8); --pm-soft:light-dark(#e5f3ef,#243f3a); --pm-alert:light-dark(#81551a,#f5cc8a); --pm-alert-bg:light-dark(#fff4df,#403322); font:400 14px/1.55 system-ui,sans-serif; color:var(--pm-ink); }
+    #portfolio-monitor-concept * { box-sizing:border-box; }
+    #portfolio-monitor-concept [hidden] { display:none!important; }
+    #portfolio-monitor-concept .pm-app { background:var(--pm-bg); border:1px solid var(--pm-line); border-radius:16px; overflow:hidden; }
+    #portfolio-monitor-concept header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:20px 110px 20px 24px; background:var(--pm-panel); border-bottom:1px solid var(--pm-line); }
+    #portfolio-monitor-concept .pm-brand { font-weight:650; letter-spacing:-.02em; font-size:18px; }
+    #portfolio-monitor-concept button { font:inherit; color:var(--pm-ink); background:var(--pm-panel); border:1px solid var(--pm-line); border-radius:8px; padding:9px 13px; }
+    #portfolio-monitor-concept button[aria-pressed="true"] { color:var(--pm-panel); background:var(--pm-ink); }
+    #portfolio-monitor-concept .pm-main { padding:24px; display:grid; gap:20px; }
+    #portfolio-monitor-concept h2 { font-size:27px; letter-spacing:-.035em; margin:0; }
+    #portfolio-monitor-concept h3 { font-size:18px; margin:0; }
+    #portfolio-monitor-concept p { margin:6px 0; }
+    #portfolio-monitor-concept .pm-muted { color:var(--pm-muted); }
+    #portfolio-monitor-concept .pm-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    #portfolio-monitor-concept .pm-tag { display:inline-block; padding:3px 8px; margin:4px 4px 0 0; background:var(--pm-soft); color:var(--pm-accent); border-radius:5px; font-size:12px; }
+    #portfolio-monitor-concept .pm-layout { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:20px; align-items:start; }
+    #portfolio-monitor-concept .pm-project, #portfolio-monitor-concept .pm-status { background:var(--pm-panel); border:1px solid var(--pm-line); border-radius:12px; padding:20px; min-width:0; }
+    #portfolio-monitor-concept .pm-project { display:grid; gap:15px; }
+    #portfolio-monitor-concept .pm-label { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--pm-muted); }
+    #portfolio-monitor-concept .pm-note { border-top:1px solid var(--pm-line); padding-top:13px; }
+    #portfolio-monitor-concept .pm-link { color:var(--pm-accent); }
+    #portfolio-monitor-concept .pm-warning { border-radius:9px; padding:13px 16px; background:var(--pm-alert-bg); color:var(--pm-alert); }
+    #portfolio-monitor-concept ol { padding-left:23px; margin:16px 0; }
+    #portfolio-monitor-concept li { padding:5px 0 12px 5px; }
+    #portfolio-monitor-concept summary { padding:9px 0; }
+    #portfolio-monitor-concept code { overflow-wrap:anywhere; }
+    #portfolio-monitor-concept .pm-actions { display:flex; flex-wrap:wrap; gap:8px; }
+    @media(max-width:650px) { #portfolio-monitor-concept .pm-layout { grid-template-columns:1fr; } #portfolio-monitor-concept .pm-main { padding:16px; } #portfolio-monitor-concept header { padding-left:16px; } }
+    @media(pointer:coarse) { #portfolio-monitor-concept button, #portfolio-monitor-concept summary { min-height:44px; } }
+  </style>
+  <div class="pm-app">
+    <header>
+      <div><div class="pm-brand">Ivan / Project observatory</div><div class="pm-muted">Illustrative content · no live connection</div></div>
+      <button type="button" class="cursor-interaction" id="pm-mode" aria-pressed="false">Preview developer view</button>
+    </header>
+    <main class="pm-main">
+      <div class="pm-row">
+        <div><div class="pm-label" id="pm-view-label">Visitor view</div><h2>Useful projects. Visible progress.</h2><p class="pm-muted">What they solve, how they work, and what changed.</p></div>
+        <span class="pm-tag">✓ Last published version available</span>
+      </div>
+      <div class="pm-warning" data-owner hidden><strong>Needs your attention · 1 content flag</strong><br>A draft contains potentially explicit wording. Proposed behavior: keep the previous version public until reviewed.</div>
+      <div class="pm-layout">
+        <article class="pm-project" aria-label="Example project">
+          <div class="pm-row"><div class="pm-label">Example project</div><span class="pm-tag">Pinned by owner</span></div>
+          <h3>LLM Research Agent</h3>
+          <div><div class="pm-label">The problem it solves</div><p>Helps researchers turn a large collection of papers into a concise, organized report they can check against original sources.</p></div>
+          <div><div class="pm-label">Built with</div><span class="pm-tag">Python</span><span class="pm-tag">LangChain</span><span class="pm-tag">OpenAI API</span><p class="pm-muted">Architecture and library claims will link to repository evidence.</p></div>
+          <div class="pm-note"><div class="pm-label">Latest change</div><p>Added source links to generated reports so readers can verify the findings.</p><span class="pm-link">Commit evidence · illustrative</span></div>
+          <details><summary class="cursor-interaction">Where this technology is used in industry</summary><p>Company examples will include a first-party engineering article, the technology used, and its business purpose.</p><p class="pm-muted">No company claim published until its source is verified.</p></details>
+          <div class="pm-actions" data-owner hidden><button type="button" class="cursor-interaction" data-demo-action="Edit project">Edit project</button><button type="button" class="cursor-interaction" data-demo-action="Repository selection">Manage selection</button></div>
+        </article>
+        <aside class="pm-status" aria-label="Update activity">
+          <div class="pm-label">Update activity</div><h3 id="pm-status-title">Published successfully</h3><p class="pm-muted">The latest checked summary is available.</p>
+          <ol>
+            <li><strong>Read GitHub</strong><br><span class="pm-muted">README, dependencies, and recent changes</span></li>
+            <li><strong>Explain the changes</strong><br><span class="pm-muted">Connected the code changes to a feature</span></li>
+            <li><strong>Check the draft</strong><br><span class="pm-muted">Validated sources and checked content</span></li>
+            <li><strong>Publish</strong><br><span class="pm-muted">Portfolio data updated</span></li>
+          </ol>
+          <div data-owner hidden>
+            <div class="pm-actions"><button type="button" class="cursor-interaction" data-demo-action="Update now">Update now</button><button type="button" class="cursor-interaction" data-demo-action="Review flag">Review flag</button></div>
+            <details><summary class="cursor-interaction">Technical trace</summary><p><code>read_repository → summarize_changes → validate → publish</code></p><p class="pm-muted">Private view: tool inputs, outputs, duration, failures, and LangSmith trace link.</p></details>
+          </div>
+          <p class="pm-muted pm-note" id="pm-action-message" aria-live="polite">Manual updates · automatic schedule planned</p>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById('portfolio-monitor-concept');
+      const saved = window.openai?.widgetState;
+      const state = {developer: saved?.modelContent?.developerPreview === true};
+      const toggle = root.querySelector('#pm-mode');
+      const message = root.querySelector('#pm-action-message');
+      function render() {
+        root.querySelectorAll('[data-owner]').forEach(el => {el.hidden = !state.developer;});
+        toggle.setAttribute('aria-pressed', String(state.developer));
+        toggle.textContent = state.developer ? 'Preview visitor view' : 'Preview developer view';
+        root.querySelector('#pm-view-label').textContent = state.developer ? 'Developer preview · simulated login' : 'Visitor view';
+      }
+      function remember() {
+        if (window.openai?.setWidgetState) window.openai.setWidgetState({modelContent:{developerPreview:state.developer},privateContent:null}).catch(() => {});
+      }
+      toggle.addEventListener('click', () => {state.developer = !state.developer; render(); remember();});
+      root.querySelectorAll('[data-demo-action]').forEach(button => button.addEventListener('click', () => {message.textContent = button.dataset.demoAction + ' selected · preview only; no repository changes.';}));
+      window.addEventListener('openai:set_globals', event => {
+        const incoming = event.detail?.globals?.widgetState?.modelContent?.developerPreview;
+        if (typeof incoming === 'boolean') {state.developer = incoming; render();}
+      });
+      render();
+      if (globalThis.Tweak) {
+        const tweak = new Tweak({container:root,onChange:render});
+        tweak.addToggle(state,'developer',{label:'Developer preview'});
+      }
+    })();
+  </script>
+</div>
