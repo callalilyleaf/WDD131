@@ -5,6 +5,7 @@
   --secondary-color: #fffcf6;
   --accent1-color: #e5eafa;
   --accent2-color: #66717e;
+  --secondary-text-color: #4e5864;
   --gray-color: #9f9f9f;
   --heading-font: "Google Sans Flex", Helvetica, sans-serif;
   --paragraph-font: "Google Sans Flex", Helvetica, sans-serif;
@@ -57,13 +58,13 @@ nav a.active {
   color: var(--secondary-color);
 }
 
-/* ── Hero (mirrors home page layout: text left, image right) ── */
 .project-hero {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 3rem;
   align-items: center;
-  padding: 3rem 3rem 1rem 3rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
 }
 
 .project-hero .hero-text h1 {
@@ -77,17 +78,18 @@ nav a.active {
 
 .project-hero .hero-photo {
   width: 100%;
-  max-width: 280px;
+  max-width: 200px;
   border-radius: 4px;
   object-fit: cover;
   justify-self: center;
+  margin: 0 auto;
 }
 
 /* ── Search bar (below hero, centered) ── */
 .search-below {
   display: flex;
   justify-content: center;
-  padding: 0 3rem 1.5rem;
+  padding: 0 1.5rem 1.5rem;
 }
 
 .search-below input {
@@ -117,16 +119,16 @@ nav a.active {
 .mode-switch-container {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   gap: 0.75rem;
-  padding: 0 3rem 1.5rem;
+  padding: 0 1.5rem 1.5rem;
 }
 
 .switch-label {
   font-family: var(--heading-font);
   font-size: 0.95rem;
   font-weight: 400;
-  color: var(--gray-color);
+  color: var(--secondary-text-color);
   transition: color 0.3s, font-weight 0.3s;
   user-select: none;
 }
@@ -180,7 +182,7 @@ nav a.active {
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  padding: 0 3rem 1.5rem;
+  padding: 0 1.5rem 1.5rem;
   flex-wrap: wrap;
 }
 
@@ -223,7 +225,7 @@ nav a.active {
   padding: 0.3em 1em;
   font-family: var(--paragraph-font);
   font-size: 0.82rem;
-  color: var(--gray-color);
+  color: var(--secondary-text-color);
   cursor: pointer;
   white-space: nowrap;
   align-self: flex-start;
@@ -239,9 +241,9 @@ nav a.active {
 /* ── Projects Grid (Search mode) ── */
 .projects-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 1.25rem;
-  padding: 0 3rem 3rem;
+  padding: 0 1.5rem 2rem;
 }
 
 .no-results {
@@ -260,7 +262,7 @@ nav a.active {
   gap: 0.6rem;
 }
 
-.project-card h3 {
+.project-card h2 {
   font-family: var(--heading-font);
   font-size: 1rem;
   font-weight: 500;
@@ -286,7 +288,7 @@ nav a.active {
   font-family: var(--paragraph-font);
   font-size: 0.75rem;
   font-weight: 400;
-  color: var(--accent2-color);
+  color: var(--secondary-text-color);
   border: 1px solid var(--accent2-color);
   border-radius: 20px;
   padding: 0.2em 0.8em;
@@ -296,9 +298,9 @@ nav a.active {
 /* ── Timeline Mode ── */
 .recent-banner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-  padding: 2rem 3rem;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
 }
 
 .recent-left,
@@ -315,7 +317,7 @@ hr {
   height: 3px;
   border: none;
   background: var(--accent1-color);
-  margin: 3rem 3rem;
+  margin: 0 1.5rem;
 }
 
 .timeline-direction {
@@ -329,15 +331,15 @@ hr {
 /* ── Timeline Layout ── */
 .timeline {
   position: relative;
-  padding: 1rem 3rem 3rem;
+  padding: 1rem 1.5rem 2rem;
 }
 
 /* Center vertical line */
 .timeline::before {
   content: "";
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 1.5rem;
+  transform: none;
   top: 0;
   bottom: 0;
   width: 2px;
@@ -346,18 +348,19 @@ hr {
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   margin-bottom: 2.5rem;
   position: relative;
+  padding-left: 2.5rem;
 }
 
 /* Dot on center line */
 .timeline-item::before {
   content: "";
   position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
+  left: 1.5rem;
+  top: 1.25rem;
+  transform: translateX(-50%);
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -365,39 +368,11 @@ hr {
   z-index: 1;
 }
 
-/* Odd items: card on left, date on right */
-.timeline-item:nth-child(odd) .project-card {
-  grid-column: 1;
-  margin-right: 2.5rem;
-}
-
-.timeline-item:nth-child(odd) .item-date {
-  grid-column: 2;
-  display: flex;
-  align-items: center;
-  padding-left: 2.5rem;
+.item-date {
   font-size: 0.88rem;
   font-weight: 300;
   color: var(--accent2-color);
-}
-
-/* Even items: date on left, card on right */
-.timeline-item:nth-child(even) .project-card {
-  grid-column: 2;
-  grid-row: 1;
-  margin-left: 2.5rem;
-}
-
-.timeline-item:nth-child(even) .item-date {
-  grid-column: 1;
-  grid-row: 1;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding-right: 2.5rem;
-  font-size: 0.88rem;
-  font-weight: 300;
-  color: var(--accent2-color);
+  padding-top: 0.4rem;
 }
 
 /* ── Footer ── */
@@ -405,9 +380,12 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.25rem 3rem;
+  padding: 1.5rem;
   background-color: var(--primary-color);
   color: var(--secondary-color);
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
 }
 
 footer p {
@@ -433,87 +411,93 @@ footer p {
   color: var(--accent1-color);
 }
 
-/* ── Responsive (< 768px) ── */
-@media (max-width: 768px) {
+@media (min-width: 769px) {
   .project-hero {
-    grid-template-columns: 1fr;
-    padding: 2rem 1.5rem;
-    text-align: center;
+    grid-template-columns: 1fr 1fr;
+    padding: 3rem 3rem 1rem 3rem;
   }
 
   .project-hero .hero-photo {
-    max-width: 200px;
-    margin: 0 auto;
+    max-width: 280px;
   }
 
   .search-below {
-    padding: 0 1.5rem 1.5rem;
+    padding: 0 3rem 1.5rem;
   }
 
   .mode-switch-container {
-    justify-content: center;
-    padding: 0 1.5rem 1.5rem;
+    justify-content: flex-end;
+    padding: 0 3rem 1.5rem;
   }
 
   .filter-bar {
-    padding: 0 1.5rem 1.5rem;
+    padding: 0 3rem 1.5rem;
   }
 
   .projects-grid {
-    grid-template-columns: 1fr;
-    padding: 0 1.5rem 2rem;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 3rem 3rem;
   }
 
   .recent-banner {
-    grid-template-columns: 1fr;
-    padding: 1.5rem;
-    gap: 1rem;
+    grid-template-columns: 1fr 1fr;
+    padding: 2rem 3rem;
+    gap: 2rem;
   }
 
   hr {
-    margin: 0 1.5rem;
+    margin: 3rem 3rem;
   }
 
   .timeline {
-    padding: 1rem 1.5rem 2rem;
+    padding: 1rem 3rem 3rem;
   }
 
   .timeline::before {
-    left: 1.5rem;
-    transform: none;
-  }
-
-  .timeline-item {
-    grid-template-columns: 1fr;
-    padding-left: 2.5rem;
-  }
-
-  .timeline-item::before {
-    left: 1.5rem;
-    top: 1.25rem;
+    left: 50%;
     transform: translateX(-50%);
   }
 
-  .timeline-item:nth-child(odd) .project-card,
-  .timeline-item:nth-child(even) .project-card {
-    grid-column: 1;
-    grid-row: 1;
-    margin: 0;
+  .timeline-item {
+    grid-template-columns: 1fr 1fr;
+    padding-left: 0;
   }
 
-  .timeline-item:nth-child(odd) .item-date,
+  .timeline-item::before {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .timeline-item:nth-child(even) .project-card {
+    grid-column: 2;
+    margin-left: 2.5rem;
+    grid-row: 1;
+  }
+
+  .timeline-item:nth-child(odd) .item-date {
+    grid-column: 2;
+    padding: 0 0 0 2.5rem;
+    display: flex;
+    align-items: center;
+  }
+
   .timeline-item:nth-child(even) .item-date {
-    grid-column: 1;
-    grid-row: 2;
-    justify-content: flex-start;
-    padding: 0.4rem 0 0;
-    text-align: left;
+    grid-row: 1;
+    justify-content: flex-end;
+    padding: 0 2.5rem 0 0;
+    display: flex;
+    align-items: center;
   }
 
   footer {
-    flex-direction: column;
-    gap: 1rem;
-    text-align: center;
-    padding: 1.5rem;
+    padding: 1.25rem 3rem;
+    flex-direction: row;
+    gap: 0;
+    text-align: start;
+  }
+
+  .timeline-item:nth-child(odd) .project-card {
+    margin-right: 2.5rem;
   }
 }

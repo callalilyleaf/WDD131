@@ -13,13 +13,13 @@ function link(label, address) {
 function card(project) {
   const node = element("article", "", "project-card");
   node.dataset.tags = JSON.stringify(project.tags);
-  const title = element("h3");
+  const title = element("h2");
   title.append(project.url ? link(project.title, project.url) : project.title);
   const tags = element("div", "", "card-tags");
   tags.append(...project.tags.map(t => element("span", "#"+t, "card-tag")));
   node.append(title, element("p", project.description), tags);
   if (!project.url) return node;
-  node.append(element("h4","Latest change"), element("p",project.latest));
+  node.append(element("h3","Latest change"), element("p",project.latest));
   const details = element("details");
   details.append(element("summary","Evidence and industry examples"));
   for (const url of project.evidence) {
@@ -50,7 +50,7 @@ function applyFilters() {
 
   cards.forEach((card) => {
     const cardTags = JSON.parse(card.dataset.tags);
-    const title = card.querySelector("h3").textContent.toLowerCase();
+    const title = card.querySelector("h2").textContent.toLowerCase();
     const desc = card.querySelector("p").textContent.toLowerCase();
 
     const tagMatch =
