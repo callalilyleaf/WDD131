@@ -1,47 +1,92 @@
 {
   "version": 1,
-  "snapshotId": "8e60edfa-1bb5-47d1-818f-ab2c2a553864",
-  "publishedAt": "2026-12-12T19:25:52.058135+00:00",
+  "snapshotId": "4084d46c-c7d3-430b-9582-cb310356d047",
+  "publishedAt": "2026-12-12T21:22:52.891766+00:00",
   "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
   "projects": [
     {
       "id": "1490461186",
       "title": "portfolio-monitor",
       "url": "https://github.com/callalilyleaf/portfolio-monitor",
-      "description": "Show sync progress while updates run with a spinner and step/status message",
+      "description": "Fixed monitor alerts, activity, and company references including alert classification and legacy alert recovery migrations.",
       "tags": [
+        "JavaScript",
         "TypeScript",
-        "React",
-        "CSS",
-        "HTML"
+        "Python",
+        "SQLite",
+        "SQL",
+        "Cloudflare D1"
       ],
-      "latest": "Added an interactive run status component displaying progress steps and a spinner when portfolio updates are triggered.",
-      "date": "2026-12-12T19:17:28Z",
-      "revision": "94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4",
-      "configuration": "294157573e3c6eff5fccbdcee0e3f940030354da815b4e4f363a7b473e7668ec",
+      "latest": "Added migrations for alert history, alert recovery, and legacy alert recovery, along with associated test cases.",
+      "date": "2026-12-12T19:57:20Z",
+      "revision": "90a211273b2a029554fff4728f66b3ebba0ef99cef192990660ef804adf9a160",
+      "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
       "evidence": [
-        "https://github.com/callalilyleaf/portfolio-monitor/commit/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/README.md",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/package.json",
-        "https://github.com/callalilyleaf/portfolio-monitor/blob/94cde3bb3a49b492dafaa148de6278e97a15ef0b3eb72df207281bbc7a64fdb4/agent/requirements.txt"
+        "https://github.com/callalilyleaf/portfolio-monitor/commit/d0ddd071e08c0733b61e345538c65a834083d47e2a095b82e65d00ac43856b8d",
+        "https://github.com/callalilyleaf/portfolio-monitor/commit/90a211273b2a029554fff4728f66b3ebba0ef99cef192990660ef804adf9a160",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/90a211273b2a029554fff4728f66b3ebba0ef99cef192990660ef804adf9a160/README.md",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/90a211273b2a029554fff4728f66b3ebba0ef99cef192990660ef804adf9a160/package.json",
+        "https://github.com/callalilyleaf/portfolio-monitor/blob/90a211273b2a029554fff4728f66b3ebba0ef99cef192990660ef804adf9a160/agent/requirements.txt"
       ],
-      "industry": []
+      "industry": [
+        {
+          "technology": "Python",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox uses mypy for type checking across millions of lines of Python, improving code understanding and maintenance at scale.",
+          "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
+          "verified": "2026-12-12"
+        },
+        {
+          "technology": "Python",
+          "company": "Meta",
+          "companyId": "meta",
+          "iconText": "\u221e",
+          "iconColor": "0866FF",
+          "use": "Meta uses Python across backend services, Instagram, data science, and machine learning work.",
+          "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python/",
+          "verified": "2026-12-12",
+          "rank": 7
+        },
+        {
+          "technology": "TypeScript",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox migrated its web client toward TypeScript and React; its Edison web client grew to nearly two million lines of TypeScript.",
+          "url": "https://dropbox.tech/frontend/edison-webserver-a-faster-more-powerful-dropbox-on-the-web",
+          "verified": "2026-12-12"
+        },
+        {
+          "technology": "JavaScript",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox describes JavaScript in its browser application and its engineering work to reduce JavaScript bundle size and improve page performance.",
+          "url": "https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent",
+          "verified": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "1138726010",
       "title": "WDD131",
       "url": "https://github.com/callalilyleaf/WDD131",
-      "description": "Dynamic web fundamentals portfolio project with search features, project timeline, starter JSON data integration, and portfolio monitor concepts.",
+      "description": "Dynamic web fundamentals portfolio project with search features, project timeline, and integration of monitored portfolio projects from starter data.",
       "tags": [
         "HTML",
         "CSS",
         "JavaScript",
         "JSON"
       ],
-      "latest": "Render monitored projects in portfolio search and timeline, fix mobile-first styles, improve text contrast, and update asset naming.",
+      "latest": "Render monitored projects in portfolio search and timeline, fix mobile-first CSS styles, and improve text contrast.",
       "date": "2026-12-12T04:04:57Z",
       "revision": "41d97c176169480aca8e0d768e6bebfd9de621eb",
-      "configuration": "294157573e3c6eff5fccbdcee0e3f940030354da815b4e4f363a7b473e7668ec",
+      "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
       "evidence": [
         "https://github.com/callalilyleaf/WDD131/commit/41d97c176169480aca8e0d768e6bebfd9de621eb",
         "https://github.com/callalilyleaf/WDD131/commit/b68eef76d5d9b9c51b9217272581d36c14ad297b",
@@ -49,13 +94,24 @@
         "https://github.com/callalilyleaf/WDD131/commit/bccd98739b64c5248d5b4bc8c4b24cf38b660d5c",
         "https://github.com/callalilyleaf/WDD131/blob/41d97c176169480aca8e0d768e6bebfd9de621eb/README.md"
       ],
-      "industry": []
+      "industry": [
+        {
+          "technology": "JavaScript",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox describes JavaScript in its browser application and its engineering work to reduce JavaScript bundle size and improve page performance.",
+          "url": "https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent",
+          "verified": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "1419930762",
       "title": "mealprep_assistant",
       "url": "https://github.com/callalilyleaf/mealprep_assistant",
-      "description": "Helps users figure out what to cook and what to buy for meal prep using AI.",
+      "description": "A meal prep assistant application that helps users decide what to cook and what to buy.",
       "tags": [
         "Python",
         "LangChain",
@@ -65,7 +121,7 @@
       "latest": "No changes in the reporting period.",
       "date": "2026-10-14T23:37:50Z",
       "revision": "bebfbb522bd9b4322a90474984e5c7a70ac4537b",
-      "configuration": "294157573e3c6eff5fccbdcee0e3f940030354da815b4e4f363a7b473e7668ec",
+      "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
       "evidence": [
         "https://github.com/callalilyleaf/mealprep_assistant/blob/bebfbb522bd9b4322a90474984e5c7a70ac4537b/README.md",
         "https://github.com/callalilyleaf/mealprep_assistant/blob/bebfbb522bd9b4322a90474984e5c7a70ac4537b/pyproject.toml"
@@ -74,9 +130,23 @@
         {
           "technology": "Python",
           "company": "Dropbox",
-          "use": "Dropbox uses mypy to catch type errors across millions of lines of Python.",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox uses mypy for type checking across millions of lines of Python, improving code understanding and maintenance at scale.",
           "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
-          "verified": "2026-12-09"
+          "verified": "2026-12-12"
+        },
+        {
+          "technology": "Python",
+          "company": "Meta",
+          "companyId": "meta",
+          "iconText": "\u221e",
+          "iconColor": "0866FF",
+          "use": "Meta uses Python across backend services, Instagram, data science, and machine learning work.",
+          "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python/",
+          "verified": "2026-12-12",
+          "rank": 7
         }
       ]
     },
@@ -84,16 +154,16 @@
       "id": "1398713156",
       "title": "DS-295R-agentic-programming-class-notes",
       "url": "https://github.com/callalilyleaf/DS-295R-agentic-programming-class-notes",
-      "description": "A Google Colab collection of notes for DS 295R.",
+      "description": "Google-Colab collection of DS 295R notes",
       "tags": [
-        "Google Colab",
         "Jupyter Notebook",
+        "Google Colab",
         "Python"
       ],
       "latest": "No changes in the reporting period.",
       "date": "2026-09-30T20:39:33Z",
       "revision": "f5ceb50f20d55ab91a0dec96aa52295562f2db6a",
-      "configuration": "294157573e3c6eff5fccbdcee0e3f940030354da815b4e4f363a7b473e7668ec",
+      "configuration": "a7d5dae5085f81c222821b5b89031f51aa8a66f7075579410e8b4a3858a7d349",
       "evidence": [
         "https://github.com/callalilyleaf/DS-295R-agentic-programming-class-notes/blob/f5ceb50f20d55ab91a0dec96aa52295562f2db6a/README.md"
       ],
@@ -101,9 +171,23 @@
         {
           "technology": "Python",
           "company": "Dropbox",
-          "use": "Dropbox uses mypy to catch type errors across millions of lines of Python.",
+          "companyId": "dropbox",
+          "iconText": "D",
+          "iconColor": "0061FF",
+          "use": "Dropbox uses mypy for type checking across millions of lines of Python, improving code understanding and maintenance at scale.",
           "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
-          "verified": "2026-12-09"
+          "verified": "2026-12-12"
+        },
+        {
+          "technology": "Python",
+          "company": "Meta",
+          "companyId": "meta",
+          "iconText": "\u221e",
+          "iconColor": "0866FF",
+          "use": "Meta uses Python across backend services, Instagram, data science, and machine learning work.",
+          "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python/",
+          "verified": "2026-12-12",
+          "rank": 7
         }
       ]
     }
