@@ -137,7 +137,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     const payload = await response.json();
     const {projects, version} = starter ? {projects:payload, version:1} : payload;
     if (version !== 1 || !Array.isArray(projects)) throw Error("Unknown snapshot");
-    if (payload.monitorUrl) document.querySelector("header nav").append(link("Project monitor", payload.monitorUrl));
+    if (payload.monitorUrl) {
+      document.querySelector("header nav").append(link("Project Monitor", payload.monitorUrl));
+    }
     const tags = [...new Set(projects.flatMap(p => p.tags))].sort();
     document.querySelector(".tag-list").replaceChildren(...tags.map(tag => {
       const button = element("button", "#"+tag, "tag-btn");

@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", async () => {
   // Scroll-reveal for hobby cards
   const cards = document.querySelectorAll(".hobby-card.hidden");
 
@@ -23,4 +23,19 @@ document.addEventListener("DOMContentLoaded", () => {
       card.classList.toggle("expanded");
     });
   });
+
+  try {
+    const response = await fetch("data/projects.json");
+    if (!response.ok) return;
+
+    const { monitorUrl } = await response.json();
+    if (!monitorUrl) return;
+
+    const monitorLink = document.createElement("a");
+    monitorLink.href = monitorUrl;
+    monitorLink.textContent = "Project Monitor";
+    document.querySelector("header nav").append(monitorLink);
+  } catch {
+    // Keep the homepage navigation available if project data cannot load.
+  }
 });
