@@ -1,9 +1,63 @@
 {
   "version": 1,
-  "snapshotId": "ff56d6a9-4ca0-4f36-bcca-796ddda07b84",
-  "publishedAt": "2026-12-12T22:41:42.509103+00:00",
+  "snapshotId": "2847778b-32f4-45f0-9ea1-48948373ceb8",
+  "publishedAt": "2026-12-13T00:52:27.328183+00:00",
   "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
   "projects": [
+    {
+      "id": "1138726010",
+      "title": "WDD131",
+      "url": "https://github.com/callalilyleaf/WDD131",
+      "description": "Updated portfolio integration with project monitor link support on home and project pages, and refreshed project data/metadata.",
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Cloudflare"
+      ],
+      "latest": "Added dynamic Project Monitor navigation link rendering from project data to both the homepage and projects page. Based on selected recent commits.",
+      "date": "2026-12-12T22:46:57Z",
+      "revision": "5ba92a0dd710a9f86a44571795349d8411df6886",
+      "configuration": "35dc5f1aee3433cfe141b2d4878d08b0f8facb6bb846df04e46a9f858f1375fb",
+      "evidence": [
+        "https://github.com/callalilyleaf/WDD131/commit/70fc4b5a7c87b7b31e2c63bb995f77543ba1c33b",
+        "https://github.com/callalilyleaf/WDD131/commit/5ba92a0dd710a9f86a44571795349d8411df6886",
+        "https://github.com/callalilyleaf/WDD131/blob/5ba92a0dd710a9f86a44571795349d8411df6886/README.md"
+      ],
+      "industry": [
+        {
+          "technology": "TypeScript",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "use": "Dropbox migrated its web client toward TypeScript and React; its Edison web client grew to nearly two million lines of TypeScript.",
+          "url": "https://dropbox.tech/frontend/edison-webserver-a-faster-more-powerful-dropbox-on-the-web",
+          "verified": "2026-12-12",
+          "companyIcon": "/company-icons/dropbox.png"
+        },
+        {
+          "technology": "JavaScript",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "use": "Dropbox describes JavaScript in its browser application and its engineering work to reduce JavaScript bundle size and improve page performance.",
+          "url": "https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent",
+          "verified": "2026-12-12",
+          "companyIcon": "/company-icons/dropbox.png"
+        },
+        {
+          "technology": "React",
+          "company": "Meta",
+          "companyId": "meta",
+          "use": "Meta uses React across web, mobile, desktop, and mixed-reality interfaces, including the Meta Horizon Store.",
+          "url": "https://engineering.fb.com/2024/10/02/android/react-at-meta-connect-2024/",
+          "verified": "2026-12-12",
+          "companyIcon": "/company-icons/meta.svg",
+          "rank": 7
+        }
+      ]
+    },
     {
       "id": "1490461186",
       "title": "portfolio-monitor",
@@ -46,40 +100,6 @@
           "verified": "2026-12-12",
           "companyIcon": "/company-icons/meta.svg",
           "rank": 7
-        }
-      ]
-    },
-    {
-      "id": "1138726010",
-      "title": "WDD131",
-      "url": "https://github.com/callalilyleaf/WDD131",
-      "description": "Dynamic web fundamentals portfolio project with search features, project timeline, starter JSON dataset, and responsive styles.",
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "JSON"
-      ],
-      "latest": "Integrated portfolio monitor concept, rendered monitored projects in search and timeline views, and updated CSS styles and asset references for better mobile-first layout and contrast.",
-      "date": "2026-12-12T04:04:57Z",
-      "revision": "41d97c176169480aca8e0d768e6bebfd9de621eb",
-      "configuration": "35dc5f1aee3433cfe141b2d4878d08b0f8facb6bb846df04e46a9f858f1375fb",
-      "evidence": [
-        "https://github.com/callalilyleaf/WDD131/commit/41d97c176169480aca8e0d768e6bebfd9de621eb",
-        "https://github.com/callalilyleaf/WDD131/commit/b68eef76d5d9b9c51b9217272581d36c14ad297b",
-        "https://github.com/callalilyleaf/WDD131/commit/be9cb4f6bd47b827d5b4e76fd6e892354850f013",
-        "https://github.com/callalilyleaf/WDD131/commit/bccd98739b64c5248d5b4bc8c4b24cf38b660d5c",
-        "https://github.com/callalilyleaf/WDD131/blob/41d97c176169480aca8e0d768e6bebfd9de621eb/README.md"
-      ],
-      "industry": [
-        {
-          "technology": "JavaScript",
-          "company": "Dropbox",
-          "companyId": "dropbox",
-          "use": "Dropbox describes JavaScript in its browser application and its engineering work to reduce JavaScript bundle size and improve page performance.",
-          "url": "https://dropbox.tech/frontend/how-we-reduced-the-size-of-our-javascript-bundles-by-33-percent",
-          "verified": "2026-12-12",
-          "companyIcon": "/company-icons/dropbox.png"
         }
       ]
     },
