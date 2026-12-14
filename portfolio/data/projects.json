@@ -1,9 +1,52 @@
 {
   "version": 1,
-  "snapshotId": "2847778b-32f4-45f0-9ea1-48948373ceb8",
-  "publishedAt": "2026-12-13T00:52:27.328183+00:00",
+  "snapshotId": "b1990d35-84a6-4dbe-8efd-86ea86d60a52",
+  "publishedAt": "2026-12-14T23:11:35.559298+00:00",
   "monitorUrl": "https://portfolio-monitor.callalilyleaf-portfolio.workers.dev",
   "projects": [
+    {
+      "id": "1494697855",
+      "title": "local-deustch-agent",
+      "url": "https://github.com/callalilyleaf/local-deustch-agent",
+      "description": "A local German learning and translation agent built with LangChain and Google GenAI.",
+      "tags": [
+        "Python",
+        "LangChain",
+        "Google GenAI",
+        "Pydantic",
+        "uv"
+      ],
+      "latest": "Updated working deutsch agent with main application script, structured translation outputs, and system prompts.",
+      "date": "2026-12-13T06:06:48Z",
+      "revision": "fc0509df6bfa6e772ee4e7bbec350516ebb9638f",
+      "configuration": "35dc5f1aee3433cfe141b2d4878d08b0f8facb6bb846df04e46a9f858f1375fb",
+      "evidence": [
+        "https://github.com/callalilyleaf/local-deustch-agent/commit/fc0509df6bfa6e772ee4e7bbec350516ebb9638f",
+        "https://github.com/callalilyleaf/local-deustch-agent/blob/fc0509df6bfa6e772ee4e7bbec350516ebb9638f/README.md",
+        "https://github.com/callalilyleaf/local-deustch-agent/blob/fc0509df6bfa6e772ee4e7bbec350516ebb9638f/pyproject.toml"
+      ],
+      "industry": [
+        {
+          "technology": "Python",
+          "company": "Dropbox",
+          "companyId": "dropbox",
+          "use": "Dropbox uses mypy for type checking across millions of lines of Python, improving code understanding and maintenance at scale.",
+          "url": "https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python",
+          "verified": "2026-12-12",
+          "companyIcon": "/company-icons/dropbox.png"
+        },
+        {
+          "technology": "Python",
+          "company": "Meta",
+          "companyId": "meta",
+          "use": "Meta uses Python across backend services, Instagram, data science, and machine learning work.",
+          "url": "https://engineering.fb.com/2026/06/30/open-source/10-years-of-metas-commitment-to-python/",
+          "verified": "2026-12-12",
+          "companyIcon": "/company-icons/meta.svg",
+          "rank": 7
+        }
+      ]
+    },
     {
       "id": "1138726010",
       "title": "WDD131",
